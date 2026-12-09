@@ -1,0 +1,27 @@
+# --- Préparation des données et EDA ---
+numpy==1.26.4
+pandas==2.2.2
+opencv-python==4.10.0.84
+matplotlib==3.9.2
+seaborn==0.13.2
+tqdm==4.66.5
+pyyaml==6.0.2
+scikit-learn==1.5.2
+
+# --- Baseline (LBP + SVM) ---
+scikit-image==0.24.0
+
+# --- Détection YOLO (installe aussi PyTorch) ---
+ultralytics==8.3.0
+
+# --- Suite du projet : base, API, dashboard, tests ---
+streamlit==1.38.0
+fastapi==0.115.0
+uvicorn==0.30.6
+pytest==8.3.3
+
+
+pillow==13.0.0
+scikit-image==0.26.0
+torch==2.15.0
+torchvision==0.29.2

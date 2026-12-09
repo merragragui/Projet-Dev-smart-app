@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+data/
+dataset/
+sorties/
+logs/
+results/cache_*
+*.zip
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+# best.pt

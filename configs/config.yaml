@@ -1,0 +1,29 @@
+# Les seuils conf_min / conf_haute sont à CALIBRER sur la validation :
+chemins:
+  modele: models/best.pt
+  donnees: data/yolo
+  db: data/qualite.db
+  sorties: sorties
+  logs: logs
+ligne:
+  taille_lot: 50
+  imgsz: 640
+  conf_inference: 0.05      # le détecteur garde tout ; le tri se fait dans le moteur de décision
+decision:
+  conf_min: 0.25            # en dessous : détection ignorée
+  conf_haute: 0.70          # critique au-dessus : REJETER ; entre conf_min et conf_haute : CONTRÔLE MANUEL
+  aire_mineur_manuel: 0.15  # défaut mineur couvrant plus de 15 % de l'image : CONTRÔLE MANUEL
+  lot_taux_rejet_validation: 0.30   # au-delà, le rejet du lot attend une validation humaine
+alertes:
+  ref_n: 200                # pièces de référence (début du flux)
+  fenetre: 100              # fenêtre courante
+  z: 3.0                    # limite de contrôle en écarts-types
+  delta_min: 0.05           # hausse minimale (5 points) pour déclencher
+  frequence: 20             # vérification toutes les 20 pièces
+classes:
+  crazing:         {gravite: critique, cause: "contraintes thermiques ou refroidissement trop rapide"}
+  inclusion:       {gravite: critique, cause: "qualité de la matière ou de la coulée"}
+  pitted_surface:  {gravite: majeur,   cause: "usure des cylindres ou décalaminage insuffisant"}
+  rolled-in_scale: {gravite: majeur,   cause: "décalaminage insuffisant avant laminage"}
+  scratches:       {gravite: mineur,   cause: "guides ou outils usés, contact mécanique"}
+  patches:         {gravite: mineur,   cause: "oxydation ou contamination de surface"}
