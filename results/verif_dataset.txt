@@ -1,0 +1,10 @@
+=== Contrôle du dataset YOLO ===
+[train] 1260 images, 1260 labels, 2951 boîtes | sans label : 0, sans image : 0, lignes invalides : 0, labels vides : 0
+      boîtes par classe : crazing=489, inclusion=736, patches=596, pitted_surface=303, rolled-in_scale=439, scratches=388
+[val] 269 images, 269 labels, 629 boîtes | sans label : 0, sans image : 0, lignes invalides : 0, labels vides : 0
+      boîtes par classe : crazing=95, inclusion=154, patches=138, pitted_surface=66, rolled-in_scale=97, scratches=79
+[test] 270 images, 270 labels, 606 boîtes | sans label : 0, sans image : 0, lignes invalides : 0, labels vides : 0
+      boîtes par classe : crazing=105, inclusion=121, patches=144, pitted_surface=63, rolled-in_scale=92, scratches=81
+Doublons exacts entre/dans les groupes : 0
+Anomalies de format : 0
+10 images de contrôle écrites dans data\check/ : ouvrez-les et vérifiez que les boîtes tombent sur les défauts.
