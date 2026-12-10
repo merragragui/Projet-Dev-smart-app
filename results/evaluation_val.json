@@ -1,0 +1,53 @@
+{
+  "split": "val",
+  "detecteur": "yolo",
+  "n_images": 270,
+  "seuils": {
+    "conf_min": 0.35,
+    "conf_haute": 0.4,
+    "aire_mineur_manuel": 0.15,
+    "lot_taux_rejet_validation": 0.3
+  },
+  "calibration": {
+    "retenus": {
+      "conf_min": 0.35,
+      "conf_haute": 0.4,
+      "n": 270,
+      "n_a_rejeter": 99,
+      "fuite_critique": 0.04040404040404041,
+      "rappel_rejet": 0.9393939393939394,
+      "rappel_non_accepte": 0.9595959595959596,
+      "sur_rejet": 0.023391812865497075,
+      "accuracy_decision": 0.8,
+      "taux_manuel": 0.4888888888888889
+    },
+    "objectif_atteint": true
+  },
+  "decision": {
+    "n": 270,
+    "n_a_rejeter": 99,
+    "matrice": {
+      "ACCEPTER": {
+        "ACCEPTER": 36,
+        "MANUEL": 43,
+        "REJETER": 2
+      },
+      "MANUEL": {
+        "ACCEPTER": 1,
+        "MANUEL": 87,
+        "REJETER": 2
+      },
+      "REJETER": {
+        "ACCEPTER": 4,
+        "MANUEL": 2,
+        "REJETER": 93
+      }
+    },
+    "fuite_critique": 0.04040404040404041,
+    "rappel_rejet": 0.9393939393939394,
+    "rappel_non_accepte": 0.9595959595959596,
+    "sur_rejet": 0.023391812865497075,
+    "accuracy_decision": 0.8,
+    "taux_manuel": 0.4888888888888889
+  }
+}
